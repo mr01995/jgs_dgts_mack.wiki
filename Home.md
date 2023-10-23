@@ -5,7 +5,9 @@
 ### Equipe de Desenvolvimento
 
 Zhuyu Chen Su
+
 Marcos Assis
+
 Gustavo Carvalho
 
 ### Resumo do Jogo
