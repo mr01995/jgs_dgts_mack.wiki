@@ -5,14 +5,12 @@
 ### Equipe de Desenvolvimento
 
 Zhuyu Chen Su
-
 Marcos Assis
-
 Gustavo Carvalho
 
 ### Resumo do Jogo
 
-Survival Nature é um jogo educativo que ensina os jogadores a lidar com desastres naturais, como terremotos, enchentes e incêndios florestais. Os jogadores assumem o papel de um sobrevivente em cenários realistas e devem aprender a tomar decisões rápidas para garantir sua própria segurança e a de outras pessoas.
+Disaster Surviving Simulator é um jogo educativo que ensina os jogadores a lidar com desastres naturais, como terremotos, enchentes e incêndios florestais. Os jogadores assumem o papel de um sobrevivente em cenários realistas e devem aprender a tomar decisões rápidas para garantir sua própria segurança e a de outras pessoas.
 Mecânicas do Jogo
 
 Os jogadores enfrentarão vários desastres naturais em ambientes 2D realistas. Eles devem coletar recursos, interagir com outros personagens e tomar decisões estratégicas para sobreviver.
